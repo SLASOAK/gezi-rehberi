@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımızda - Gezi Rehberi</title>
+    <link rel="icon" href="resimler/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="planla.html">Planla</a>
+                <a class="aktif" href="hakkimizda.html">Hakkımızda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Giriş -->
+    <section class="giris kucuk foto-istanbul">
+        <div class="kapsayici">
+            <h1>Hakkımızda</h1>
+            <p>Bu siteyi neden hazırladık?</p>
+        </div>
+    </section>
+
+    <!-- Tanıtım -->
+    <section class="bolum">
+        <div class="kapsayici ikili">
+            <div>
+                <h2>Gezmeyi kolaylaştırmak istedik</h2>
+                <p>Gezi Rehberi, okul projesi olarak hazırlanmış bir tanıtım sitesidir. Amacımız, Türkiye'de gezilecek yerleri kısa ve anlaşılır şekilde anlatmaktır.</p>
+                <p>Her şehir için üç önemli yer seçtik. Yanına kısa bilgiler ve gezi önerileri ekledik.</p>
+                <a class="buton" href="galeri.html">Fotoğraflara Bak</a>
+            </div>
+            <img src="resimler/kaleici.jpg" alt="Antalya Kaleiçi limanı">
+        </div>
+    </section>
+
+    <!-- Sitede neler var -->
+    <section class="bolum acik">
+        <div class="kapsayici">
+            <h2>Sitede neler var?</h2>
+            <table>
+                <tr><th>Şehir sayfaları</th><td>İstanbul, Nevşehir (Kapadokya) ve Antalya hakkında bilgiler</td></tr>
+                <tr><th>Gezi önerileri</th><td>Yola çıkmadan önce okunacak kısa notlar</td></tr>
+                <tr><th>Galeri</th><td>Şehirlere göre ayrılmış 12 fotoğraf</td></tr>
+                <tr><th>İletişim</th><td>Görüş yazmak için örnek form</td></tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h3>Şehirler</h3>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h3>Sayfalar</h3>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

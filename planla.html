@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planla - Gezi Rehberi</title>
+    <link rel="icon" href="resimler/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu">
+                <a href="index.html">Ana Sayfa</a>
+                <a class="aktif" href="planla.html">Planla</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gezi planlayıcı -->
+    <section class="bolum">
+        <div class="kapsayici">
+            <h1>Gezini planla</h1>
+            <p class="aciklama">Seçimlerini yap, plan kendiliğinden değişsin.</p>
+
+            <div class="planlayici">
+            <!-- Seçimler -->
+            <div class="secimler">
+                <h3><label for="gun">Kaç gün kalacaksın? <span id="gunYazi">3 gün</span></label></h3>
+                <input type="range" id="gun" min="1" max="5" value="3" oninput="planGoster()">
+
+                <div class="ikiKutu">
+                    <div>
+                        <label for="butce">Toplam bütçe (TL)</label>
+                        <input type="number" id="butce" min="0" step="500" value="30000" oninput="planGoster()">
+                    </div>
+                    <div>
+                        <label for="kisi">Kişi sayısı</label>
+                        <input type="number" id="kisi" min="1" max="10" value="2" oninput="planGoster()">
+                    </div>
+                </div>
+
+                <h3>Ne istiyorsun? <small>Birden fazla seçebilirsin</small></h3>
+                <div class="secenekler">
+                    <button type="button" class="secili" onclick="cokluSec('ilgi', 'tarih', this)">Tarih</button>
+                    <button type="button" onclick="cokluSec('ilgi', 'doga', this)">Doğa</button>
+                    <button type="button" onclick="cokluSec('ilgi', 'deniz', this)">Deniz</button>
+                    <button type="button" onclick="cokluSec('ilgi', 'yemek', this)">Yemek</button>
+                    <button type="button" onclick="cokluSec('ilgi', 'foto', this)">Fotoğraf</button>
+                    <button type="button" onclick="cokluSec('ilgi', 'macera', this)">Macera</button>
+                </div>
+
+                <h3>Ne zaman gideceksin?</h3>
+                <div class="secenekler">
+                    <button type="button" class="secili" onclick="tekSec('mevsim', 'ilkbahar', this)">İlkbahar</button>
+                    <button type="button" onclick="tekSec('mevsim', 'yaz', this)">Yaz</button>
+                    <button type="button" onclick="tekSec('mevsim', 'sonbahar', this)">Sonbahar</button>
+                    <button type="button" onclick="tekSec('mevsim', 'kis', this)">Kış</button>
+                </div>
+
+                <h3>Kiminle gidiyorsun?</h3>
+                <div class="secenekler">
+                    <button type="button" onclick="tekSec('kimle', 'tek', this)">Tek başıma</button>
+                    <button type="button" onclick="tekSec('kimle', 'aile', this)">Ailem</button>
+                    <button type="button" class="secili" onclick="tekSec('kimle', 'arkadas', this)">Arkadaşlarım</button>
+                </div>
+
+                <h3>Nerede kalmak istersin?</h3>
+                <div class="secenekler">
+                    <button type="button" onclick="tekSec('kalma', 'pansiyon', this)">Pansiyon</button>
+                    <button type="button" class="secili" onclick="tekSec('kalma', 'otel', this)">Otel</button>
+                    <button type="button" onclick="tekSec('kalma', 'ozel', this)">Özel bir yer</button>
+                </div>
+
+                <button type="button" class="buton" onclick="window.print()">Planı Yazdır</button>
+            </div>
+
+            <!-- Sonuç -->
+            <div class="sonuclar">
+                <h2>Sana uygun şehirler</h2>
+                <div id="sehirSirasi"></div>
+
+                <h2 id="planBaslik"></h2>
+                <p id="planNeden"></p>
+                <ol id="planListe"></ol>
+                <p id="kalmaOneri"></p>
+                <p id="kimleOneri"></p>
+                <a class="buton" id="planLink" href="istanbul.html">Şehri İncele</a>
+
+                <h2>Bütçen nasıl bölünebilir?</h2>
+                <p id="butceOzet"></p>
+                <div id="butceListe"></div>
+                <p class="not">Bu bölüşüm örnektir, gerçek fiyatları göstermez.</p>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h3>Şehirler</h3>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h3>Sayfalar</h3>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

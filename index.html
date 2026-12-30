@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gezi Rehberi</title>
+    <link rel="icon" href="resimler/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu">
+                <a class="aktif" href="index.html">Ana Sayfa</a>
+                <a href="planla.html">Planla</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Giriş -->
+    <section class="giris foto-kapadokya">
+        <div class="kapsayici">
+            <h1>Türkiye'yi keşfetmeye buradan başla</h1>
+            <p>Üç güzel şehir, dokuz gezilecek yer ve yola çıkmadan önce işine yarayacak öneriler.</p>
+            <a class="buton" href="#rotalar">Şehirleri Gör</a>
+        </div>
+    </section>
+
+    <!-- Şehirler -->
+    <section class="bolum" id="rotalar">
+        <div class="kapsayici">
+            <h2>Nereye gitmek istersin?</h2>
+            <p class="aciklama">Bir şehir seç, gezilecek yerlerini ve gezi önerilerini incele.</p>
+            <div class="rotalar">
+                <a class="rota" href="kapadokya.html">
+                    <img src="resimler/kapadokya.jpg" alt="Nevşehir">
+                    <div>
+                        <h3>Nevşehir</h3>
+                        <p>Kapadokya bölgesi, peribacaları ve balonlar</p>
+                    </div>
+                </a>
+                <a class="rota" href="istanbul.html">
+                    <img src="resimler/istanbul.jpg" alt="İstanbul">
+                    <div>
+                        <h3>İstanbul</h3>
+                        <p>İki kıtayı birleştiren tarihi şehir</p>
+                    </div>
+                </a>
+                <a class="rota" href="antalya.html">
+                    <img src="resimler/antalya.jpg" alt="Antalya">
+                    <div>
+                        <h3>Antalya</h3>
+                        <p>Deniz, şelaleler ve antik kentler</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan tanıtımı -->
+    <section class="bolum acik">
+        <div class="kapsayici planTanitim">
+            <div>
+                <h2>Sana uygun geziyi bul</h2>
+                <p>Kaç gün kalacağını, bütçeni ve nasıl bir gezi istediğini seç. Sana en uygun şehri ve gün gün planı gösterelim.</p>
+            </div>
+            <a class="buton" href="planla.html">Gezimi Planla</a>
+        </div>
+    </section>
+
+    <!-- Öne çıkan yer -->
+    <section class="bolum">
+        <div class="kapsayici ikili">
+            <img src="resimler/derinkuyu.jpg" alt="Derinkuyu Yeraltı Şehri">
+            <div>
+                <h2>Yerin altında bir şehir: Derinkuyu</h2>
+                <p>Nevşehir'deki Derinkuyu, kayaya oyulmuş çok katlı bir yeraltı şehridir. İçinde odalar, tüneller ve havalandırma bacaları vardır.</p>
+                <a class="buton" href="kapadokya.html">Nevşehir'i İncele</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h3>Şehirler</h3>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h3>Sayfalar</h3>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
