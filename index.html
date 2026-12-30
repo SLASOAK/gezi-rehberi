@@ -3,22 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Türkiye'de gezilecek yerleri tanıtan gezi rehberi. İstanbul, Nevşehir (Kapadokya) ve Antalya için bilgiler, fotoğraflar ve gezi planı.">
     <title>Gezi Rehberi</title>
-    <link rel="icon" href="resimler/logo.svg">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <!-- Üst menü -->
     <header>
         <div class="kapsayici ust">
-            <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
-            <nav id="menu">
+            <a class="logo" href="index.html"><img src="images/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu" aria-label="Ana menü">
                 <a class="aktif" href="index.html">Ana Sayfa</a>
-                <a href="planla.html">Planla</a>
-                <a href="hakkimizda.html">Hakkımızda</a>
-                <a href="galeri.html">Galeri</a>
-                <a href="iletisim.html">İletişim</a>
+                <a href="diger_sayfalar/planla.html">Planla</a>
+                <a href="diger_sayfalar/hakkimizda.html">Hakkımızda</a>
+                <a href="diger_sayfalar/galeri.html">Galeri</a>
+                <a href="diger_sayfalar/iletisim.html">İletişim</a>
             </nav>
             <div class="ustButonlar">
                 <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
@@ -30,6 +31,7 @@
         </div>
     </header>
 
+    <main>
     <!-- Giriş -->
     <section class="giris foto-kapadokya">
         <div class="kapsayici">
@@ -45,22 +47,22 @@
             <h2>Nereye gitmek istersin?</h2>
             <p class="aciklama">Bir şehir seç, gezilecek yerlerini ve gezi önerilerini incele.</p>
             <div class="rotalar">
-                <a class="rota" href="kapadokya.html">
-                    <img src="resimler/kapadokya.jpg" alt="Nevşehir">
+                <a class="rota" href="diger_sayfalar/kapadokya.html">
+                    <img src="images/kapadokya.jpg" alt="Nevşehir">
                     <div>
                         <h3>Nevşehir</h3>
                         <p>Kapadokya bölgesi, peribacaları ve balonlar</p>
                     </div>
                 </a>
-                <a class="rota" href="istanbul.html">
-                    <img src="resimler/istanbul.jpg" alt="İstanbul">
+                <a class="rota" href="diger_sayfalar/istanbul.html">
+                    <img src="images/istanbul.jpg" alt="İstanbul">
                     <div>
                         <h3>İstanbul</h3>
                         <p>İki kıtayı birleştiren tarihi şehir</p>
                     </div>
                 </a>
-                <a class="rota" href="antalya.html">
-                    <img src="resimler/antalya.jpg" alt="Antalya">
+                <a class="rota" href="diger_sayfalar/antalya.html">
+                    <img src="images/antalya.jpg" alt="Antalya">
                     <div>
                         <h3>Antalya</h3>
                         <p>Deniz, şelaleler ve antik kentler</p>
@@ -77,48 +79,50 @@
                 <h2>Sana uygun geziyi bul</h2>
                 <p>Kaç gün kalacağını, bütçeni ve nasıl bir gezi istediğini seç. Sana en uygun şehri ve gün gün planı gösterelim.</p>
             </div>
-            <a class="buton" href="planla.html">Gezimi Planla</a>
+            <a class="buton" href="diger_sayfalar/planla.html">Gezimi Planla</a>
         </div>
     </section>
 
     <!-- Öne çıkan yer -->
     <section class="bolum">
         <div class="kapsayici ikili">
-            <img src="resimler/derinkuyu.jpg" alt="Derinkuyu Yeraltı Şehri">
+            <img src="images/derinkuyu.jpg" alt="Derinkuyu Yeraltı Şehri">
             <div>
                 <h2>Yerin altında bir şehir: Derinkuyu</h2>
                 <p>Nevşehir'deki Derinkuyu, kayaya oyulmuş çok katlı bir yeraltı şehridir. İçinde odalar, tüneller ve havalandırma bacaları vardır.</p>
-                <a class="buton" href="kapadokya.html">Nevşehir'i İncele</a>
+                <a class="buton" href="diger_sayfalar/kapadokya.html">Nevşehir'i İncele</a>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Alt kısım -->
     <footer>
         <div class="kapsayici">
             <div class="alt">
                 <div>
-                    <a class="logo" href="index.html"><img src="resimler/logo.svg" alt=""> Gezi Rehberi</a>
+                    <a class="logo" href="index.html"><img src="images/logo.svg" alt=""> Gezi Rehberi</a>
                     <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
                 </div>
                 <div>
-                    <h3>Şehirler</h3>
-                    <a href="istanbul.html">İstanbul</a>
-                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
-                    <a href="antalya.html">Antalya</a>
+                    <h2>Şehirler</h2>
+                    <a href="diger_sayfalar/istanbul.html">İstanbul</a>
+                    <a href="diger_sayfalar/kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="diger_sayfalar/antalya.html">Antalya</a>
                 </div>
                 <div>
-                    <h3>Sayfalar</h3>
-                    <a href="planla.html">Planla</a>
-                    <a href="hakkimizda.html">Hakkımızda</a>
-                    <a href="galeri.html">Galeri</a>
-                    <a href="iletisim.html">İletişim</a>
+                    <h2>Sayfalar</h2>
+                    <a href="diger_sayfalar/planla.html">Planla</a>
+                    <a href="diger_sayfalar/hakkimizda.html">Hakkımızda</a>
+                    <a href="diger_sayfalar/galeri.html">Galeri</a>
+                    <a href="diger_sayfalar/iletisim.html">İletişim</a>
                 </div>
             </div>
             <p class="telif">Gezi Rehberi, 2026</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
