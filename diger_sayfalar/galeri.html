@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="İstanbul, Nevşehir ve Antalya'dan şehirlere göre ayrılmış gezi fotoğrafları.">
+    <title>Galeri - Gezi Rehberi</title>
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu" aria-label="Ana menü">
+                <a href="../index.html">Ana Sayfa</a>
+                <a href="planla.html">Planla</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a class="aktif" href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <!-- Galeri -->
+    <section class="bolum">
+        <div class="kapsayici">
+            <h1>Galeri</h1>
+            <p class="aciklama">Şehir seçerek fotoğrafları ayırabilir, fotoğrafa basarak büyütebilirsin.</p>
+
+            <div class="filtreler">
+                <button class="secili" onclick="filtrele('hepsi', this)">Hepsi</button>
+                <button onclick="filtrele('istanbul', this)">İstanbul</button>
+                <button onclick="filtrele('kapadokya', this)">Nevşehir</button>
+                <button onclick="filtrele('antalya', this)">Antalya</button>
+            </div>
+
+            <div class="galeri">
+                <button data-sehir="kapadokya" onclick="fotoAc(this)"><img src="../images/kapadokya.jpg" alt="Nevşehir, Kapadokya"></button>
+                <button data-sehir="istanbul" onclick="fotoAc(this)"><img src="../images/istanbul.jpg" alt="İstanbul"></button>
+                <button data-sehir="antalya" onclick="fotoAc(this)"><img src="../images/antalya.jpg" alt="Antalya"></button>
+                <button data-sehir="kapadokya" onclick="fotoAc(this)"><img src="../images/goreme.jpg" alt="Göreme"></button>
+                <button data-sehir="istanbul" onclick="fotoAc(this)"><img src="../images/ayasofya.jpg" alt="Ayasofya"></button>
+                <button data-sehir="antalya" onclick="fotoAc(this)"><img src="../images/kaleici.jpg" alt="Kaleiçi"></button>
+                <button data-sehir="kapadokya" onclick="fotoAc(this)"><img src="../images/uchisar.jpg" alt="Uçhisar Kalesi"></button>
+                <button data-sehir="istanbul" onclick="fotoAc(this)"><img src="../images/galata.jpg" alt="Galata Kulesi"></button>
+                <button data-sehir="antalya" onclick="fotoAc(this)"><img src="../images/duden.jpg" alt="Düden Şelalesi"></button>
+                <button data-sehir="kapadokya" onclick="fotoAc(this)"><img src="../images/derinkuyu.jpg" alt="Derinkuyu Yeraltı Şehri"></button>
+                <button data-sehir="istanbul" onclick="fotoAc(this)"><img src="../images/sultanahmet.jpg" alt="Sultanahmet Camii"></button>
+                <button data-sehir="antalya" onclick="fotoAc(this)"><img src="../images/hadrian.jpg" alt="Hadrian Kapısı"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Büyük fotoğraf penceresi -->
+    <div id="buyukFoto" role="dialog" aria-label="Büyük fotoğraf">
+        <img id="buyukResim" src="../images/logo.svg" alt="">
+        <p id="fotoAdi"></p>
+        <button class="buton" id="kapatButon" onclick="fotoKapat()">Kapat</button>
+    </div>
+
+    </main>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h2>Şehirler</h2>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h2>Sayfalar</h2>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

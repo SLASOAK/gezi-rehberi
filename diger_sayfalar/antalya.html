@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Antalya gezi rehberi: Kaleiçi, Düden Şelalesi, Hadrian Kapısı ve gezi önerileri.">
+    <title>Antalya - Gezi Rehberi</title>
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu" aria-label="Ana menü">
+                <a href="../index.html">Ana Sayfa</a>
+                <a href="planla.html">Planla</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <!-- Giriş -->
+    <section class="giris kucuk foto-antalya">
+        <div class="kapsayici">
+            <h1>Antalya</h1>
+            <p>Deniz, güneş ve tarih bir arada</p>
+        </div>
+    </section>
+
+    <!-- Şehir bilgisi -->
+    <section class="bolum">
+        <div class="kapsayici ikili">
+            <div>
+                <h2>Antalya hakkında</h2>
+                <p>Antalya, Akdeniz kıyısında bir şehirdir. Plajları, şelaleleri ve antik kentleri ile her yıl çok sayıda turist çeker.</p>
+            </div>
+            <table>
+                <tr><th>Bölge</th><td>Akdeniz</td></tr>
+                <tr><th>Önerilen mevsim</th><td>İlkbahar ve yaz</td></tr>
+                <tr><th>Önerilen süre</th><td>3 gün</td></tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Gezilecek yerler -->
+    <section class="bolum acik">
+        <div class="kapsayici">
+            <h2>Gezilecek yerler</h2>
+            <div class="yerler">
+                <article class="yer">
+                    <img src="../images/kaleici.jpg" alt="Kaleiçi">
+                    <h3>Kaleiçi</h3>
+                    <p>Antalya'nın eski şehir merkezidir. Dar sokakları, eski evleri ve tarihi limanı vardır.</p>
+                </article>
+                <article class="yer">
+                    <img src="../images/duden.jpg" alt="Düden Şelalesi">
+                    <h3>Düden Şelalesi</h3>
+                    <p>Yukarı ve Aşağı Düden olarak iki bölümdür. Aşağı Düden Şelalesi denize dökülür.</p>
+                </article>
+                <article class="yer">
+                    <img src="../images/hadrian.jpg" alt="Hadrian Kapısı">
+                    <h3>Hadrian Kapısı</h3>
+                    <p>Roma İmparatoru Hadrianus'un 130 yılındaki ziyareti için yapılmıştır. Üçkapılar olarak da bilinir.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Öneriler -->
+    <section class="bolum">
+        <div class="kapsayici">
+            <h2>Gitmeden önce</h2>
+            <button class="soru" onclick="oneriAc(this)">Yazın nelere dikkat edilir? <span>+</span></button>
+            <div class="cevap"><p>Hava çok sıcak olur. Güneş kremi kullan ve bol su iç.</p></div>
+            <button class="soru" onclick="oneriAc(this)">Denize nerede girilir? <span>+</span></button>
+            <div class="cevap"><p>Şehir merkezindeki Konyaaltı Plajı'nda denize girebilirsin.</p></div>
+            <button class="soru" onclick="oneriAc(this)">Yakında başka ne var? <span>+</span></button>
+            <div class="cevap"><p>Aspendos Antik Tiyatrosu'nu ziyaret edebilirsin.</p></div>
+        </div>
+    </section>
+
+    <!-- Çanta listesi -->
+    <section class="bolum acik">
+        <div class="kapsayici">
+            <h2>Çantanı hazırla</h2>
+            <p class="aciklama">Çantana koyduklarına bas. <b id="cantaSayi">0 / 6 hazır</b></p>
+            <div class="secenekler canta">
+                <button onclick="cantaSec(this)">Kimlik</button>
+                <button onclick="cantaSec(this)">Telefon şarjı</button>
+                <button onclick="cantaSec(this)">Mayo</button>
+                <button onclick="cantaSec(this)">Havlu</button>
+                <button onclick="cantaSec(this)">Güneş kremi</button>
+                <button onclick="cantaSec(this)">Su</button>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h2>Şehirler</h2>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h2>Sayfalar</h2>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

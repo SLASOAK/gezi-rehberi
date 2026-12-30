@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nevşehir ve Kapadokya gezi rehberi: Göreme, Uçhisar Kalesi, Derinkuyu Yeraltı Şehri ve gezi önerileri.">
+    <title>Nevşehir - Gezi Rehberi</title>
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="kapsayici ust">
+            <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+            <nav id="menu" aria-label="Ana menü">
+                <a href="../index.html">Ana Sayfa</a>
+                <a href="planla.html">Planla</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <div class="ustButonlar">
+                <button id="temaButon" onclick="temaDegistir()" aria-label="Temayı değiştir" title="Temayı değiştir">
+                    <svg class="ay" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                    <svg class="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                </button>
+                <button id="menuButon" onclick="menuAc()">Menü</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <!-- Giriş -->
+    <section class="giris kucuk foto-kapadokya">
+        <div class="kapsayici">
+            <h1>Nevşehir</h1>
+            <p>Kapadokya, peribacalarının ve balonların diyarı</p>
+        </div>
+    </section>
+
+    <!-- Şehir bilgisi -->
+    <section class="bolum">
+        <div class="kapsayici ikili">
+            <div>
+                <h2>Nevşehir hakkında</h2>
+                <p>Nevşehir, İç Anadolu Bölgesi'nde bir şehirdir. Ünlü Kapadokya bölgesinin merkezi sayılır. Peribacaları, volkanik tüflerin yağmur ve rüzgarla aşınması sonucu oluşmuştur.</p>
+            </div>
+            <table>
+                <tr><th>Bölge</th><td>İç Anadolu</td></tr>
+                <tr><th>Önerilen mevsim</th><td>İlkbahar ve sonbahar</td></tr>
+                <tr><th>Önerilen süre</th><td>2 gün</td></tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Gezilecek yerler -->
+    <section class="bolum acik">
+        <div class="kapsayici">
+            <h2>Gezilecek yerler</h2>
+            <div class="yerler">
+                <article class="yer">
+                    <img src="../images/goreme.jpg" alt="Göreme">
+                    <h3>Göreme</h3>
+                    <p>Peribacalarının arasında kurulmuş bir kasabadır. Yakınında kaya kiliseleri olan Göreme Açık Hava Müzesi vardır.</p>
+                </article>
+                <article class="yer">
+                    <img src="../images/uchisar.jpg" alt="Uçhisar Kalesi">
+                    <h3>Uçhisar Kalesi</h3>
+                    <p>Kayaların içine oyulmuş doğal bir kaledir. Bölgenin en yüksek noktalarından biridir.</p>
+                </article>
+                <article class="yer">
+                    <img src="../images/derinkuyu.jpg" alt="Derinkuyu Yeraltı Şehri">
+                    <h3>Derinkuyu Yeraltı Şehri</h3>
+                    <p>Yerin altında çok katlı bir şehirdir. İçinde odalar, tüneller ve havalandırma bacaları vardır.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Öneriler -->
+    <section class="bolum">
+        <div class="kapsayici">
+            <h2>Gitmeden önce</h2>
+            <button class="soru" onclick="oneriAc(this)">Balonlar ne zaman izlenir? <span>+</span></button>
+            <div class="cevap"><p>Balonlar hava uygunsa güneş doğarken havalanır. İzlemek için erken kalkman gerekir.</p></div>
+            <button class="soru" onclick="oneriAc(this)">Ne giyilir? <span>+</span></button>
+            <div class="cevap"><p>Vadilerde yürümek için rahat ayakkabı giy. Sabahları serin olabileceği için yanına ceket al.</p></div>
+            <button class="soru" onclick="oneriAc(this)">Ne yenir? <span>+</span></button>
+            <div class="cevap"><p>Bölgenin ünlü yemeği testi kebabını deneyebilirsin.</p></div>
+        </div>
+    </section>
+
+    <!-- Çanta listesi -->
+    <section class="bolum acik">
+        <div class="kapsayici">
+            <h2>Çantanı hazırla</h2>
+            <p class="aciklama">Çantana koyduklarına bas. <b id="cantaSayi">0 / 6 hazır</b></p>
+            <div class="secenekler canta">
+                <button onclick="cantaSec(this)">Kimlik</button>
+                <button onclick="cantaSec(this)">Telefon şarjı</button>
+                <button onclick="cantaSec(this)">Ceket</button>
+                <button onclick="cantaSec(this)">Rahat ayakkabı</button>
+                <button onclick="cantaSec(this)">Şapka</button>
+                <button onclick="cantaSec(this)">Su</button>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Alt kısım -->
+    <footer>
+        <div class="kapsayici">
+            <div class="alt">
+                <div>
+                    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt=""> Gezi Rehberi</a>
+                    <p>Türkiye'nin güzel yerlerini tanıtan gezi sitesi.</p>
+                </div>
+                <div>
+                    <h2>Şehirler</h2>
+                    <a href="istanbul.html">İstanbul</a>
+                    <a href="kapadokya.html">Nevşehir (Kapadokya)</a>
+                    <a href="antalya.html">Antalya</a>
+                </div>
+                <div>
+                    <h2>Sayfalar</h2>
+                    <a href="planla.html">Planla</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="galeri.html">Galeri</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+            <p class="telif">Gezi Rehberi, 2026</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
